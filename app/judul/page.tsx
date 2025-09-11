@@ -1,15 +1,11 @@
-import {Hahaheho, Judul} from "@/component/judul";
+import {Judul} from "@/component/judul";
 
 export default function Page() {
     return (
         <div className="m-10">
-            <Judul warna="blue" ukuran={3}>
-                GOPI GANTENG
+            <Judul warna="red" ukuran={5}>
+                judul
             </Judul>
-
-            <Hahaheho warna="red" ukuran={5}>
-                GOPI HEBAT
-            </Hahaheho>
         </div>
     )
 }
